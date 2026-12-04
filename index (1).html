@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiffin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- navbar -->
+<div class="navbar">
+  <h1 class="logo">Tiffin</h1>
+  <div class="links">
+    <a href="#categories">Categories</a>
+    <a href="#menu">Menu</a>
+    <a href="#restaurants">Restaurants</a>
+    <a href="#offers">Offers</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="button">Log in</a>
+    <a href="#contact" class="button">Sign up</a>
+  </div>
+</div>
+
+<!-- hero -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>Hot food from your street, at your door in 30 minutes!</h1>
+    <p>Order from 400+ local kitchens in Gurugram. Track every step, pay on delivery or online.</p>
+    <br>
+    <form action="#restaurants">
+      <input type="text" placeholder="Enter your sector or area" required>
+      <select>
+        <option>All cuisines</option>
+        <option>Biryani</option>
+        <option>Pizza</option>
+        <option>South Indian</option>
+        <option>Desserts</option>
+      </select>
+      <button type="submit">Find food</button>
+    </form>
+  </div>
+  <div class="hero-img">
+    <img src="images/hero.svg" alt="hero image">
+  </div>
+</div>
+
+<!-- categories -->
+<div class="section" id="categories">
+  <h2>Browse by category</h2>
+  <div class="categories">
+    <a href="#menu" class="cat"><img src="images/biryani.svg" alt="biryani"><br>Biryani</a>
+    <a href="#menu" class="cat"><img src="images/pizza.svg" alt="pizza"><br>Pizza</a>
+    <a href="#menu" class="cat"><img src="images/burger.svg" alt="burger"><br>Burgers</a>
+    <a href="#menu" class="cat"><img src="images/dosa.svg" alt="dosa"><br>South Indian</a>
+    <a href="#menu" class="cat"><img src="images/momos.svg" alt="momos"><br>Momos</a>
+    <a href="#menu" class="cat"><img src="images/dessert.svg" alt="dessert"><br>Desserts</a>
+  </div>
+</div>
+
+<!-- menu -->
+<div class="section gray" id="menu">
+  <div class="menu-wrap">
+
+    <div class="filters">
+      <h2>Filters</h2>
+      <b>Diet</b><br>
+      <input type="checkbox" checked> Vegetarian<br>
+      <input type="checkbox"> Non-vegetarian<br>
+      <input type="checkbox"> Vegan<br>
+      <br>
+      <b>Price</b><br>
+      <input type="radio" name="price" checked> Under ₹200<br>
+      <input type="radio" name="price"> ₹200 - ₹400<br>
+      <input type="radio" name="price"> Above ₹400<br>
+      <br>
+      <b>Rating</b><br>
+      <input type="checkbox"> 4.0 and above<br>
+      <input type="checkbox"> Fast delivery<br>
+    </div>
+
+    <div class="dishes">
+      <h2>Featured dishes</h2>
+
+      <div class="box dish">
+        <img src="images/biryani.svg" alt="biryani">
+        <h3>Hyderabadi dum biryani</h3>
+        <p>Biryani House - 28 min</p>
+        <p class="price">₹320</p>
+        <a href="#contact" class="button">Add to cart</a>
+      </div>
+
+      <div class="box dish">
+        <img src="images/dosa.svg" alt="dosa">
+        <h3>Ghee masala dosa</h3>
+        <p>Udupi Corner - 22 min</p>
+        <p class="price">₹140</p>
+        <a href="#contact" class="button">Add to cart</a>
+      </div>
+
+      <div class="box dish">
+        <img src="images/pizza.svg" alt="pizza">
+        <h3>Wood-fired margherita</h3>
+        <p>Pizza Palazzo - 30 min</p>
+        <p class="price">₹260</p>
+        <a href="#contact" class="button">Add to cart</a>
+      </div>
+
+      <div class="box dish">
+        <img src="images/momos.svg" alt="momos">
+        <h3>Steamed veg momos</h3>
+        <p>Momo Mandir - 20 min</p>
+        <p class="price">₹120</p>
+        <a href="#contact" class="button">Add to cart</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- restaurants -->
+<div class="section" id="restaurants">
+  <h2>Featured restaurants</h2>
+  <div class="row">
+    <div class="box restaurant">
+      <img src="images/biryani.svg" alt="biryani">
+      <h3>Biryani House</h3>
+      <p>Biryani, Mughlai</p>
+      <p class="stars">★ 4.6</p>
+    </div>
+    <div class="box restaurant">
+      <img src="images/pizza.svg" alt="pizza">
+      <h3>Pizza Palazzo</h3>
+      <p>Pizza, Italian</p>
+      <p class="stars">★ 4.8</p>
+    </div>
+    <div class="box restaurant">
+      <img src="images/burger.svg" alt="burger">
+      <h3>Burger Barn</h3>
+      <p>Burgers, Fast food</p>
+      <p class="stars">★ 4.4</p>
+    </div>
+    <div class="box restaurant">
+      <img src="images/dessert.svg" alt="cake">
+      <h3>Sweet Tooth</h3>
+      <p>Cakes, Desserts</p>
+      <p class="stars">★ 4.7</p>
+    </div>
+  </div>
+</div>
+
+<!-- offers -->
+<div class="section orange" id="offers">
+  <h2>Offers this week</h2>
+  <div class="row">
+    <div class="box offer"><h3>30% off</h3><p>your first order with code <b>FIRST30</b></p></div>
+    <div class="box offer"><h3>Free delivery</h3><p>on orders above ₹399</p></div>
+    <div class="box offer"><h3>Buy 1 Get 1</h3><p>on burgers every Friday</p></div>
+  </div>
+</div>
+
+<!-- reviews -->
+<div class="section" id="reviews">
+  <h2>What our customers say</h2>
+  <div class="row">
+    <div class="box review">
+      <img src="images/priya.svg" alt="priya">
+      <p>Food arrived hot and the tracking was spot on. Ordering takes under a minute.</p>
+      <b>Priya S.</b>
+    </div>
+    <div class="box review">
+      <img src="images/arjun.svg" alt="arjun">
+      <p>Great range of local kitchens, and the offers actually work at checkout.</p>
+      <b>Arjun M.</b>
+    </div>
+    <div class="box review">
+      <img src="images/meera.svg" alt="meera">
+      <p>Support fixed a missing item in five minutes. I order here every weekend.</p>
+      <b>Meera K.</b>
+    </div>
+  </div>
+</div>
+
+<!-- contact -->
+<div class="section gray" id="contact">
+  <h2>Get in touch</h2>
+  <p>Questions about an order or want to list your restaurant? Send us a message and we reply within a day.</p>
+  <br>
+  <form class="contact-form" action="#" method="post">
+    Full name<br>
+    <input type="text" name="name" placeholder="Your name" required><br><br>
+    Email<br>
+    <input type="email" name="email" placeholder="you@example.com" required><br><br>
+    Topic<br>
+    <select name="topic">
+      <option>Order help</option>
+      <option>List my restaurant</option>
+      <option>Feedback</option>
+    </select><br><br>
+    Message<br>
+    <textarea name="msg" rows="4" placeholder="How can we help?" required></textarea><br><br>
+    <button type="submit">Send message</button>
+  </form>
+</div>
+
+<!-- footer -->
+<div class="footer">
+  <h2>Tiffin</h2>
+  <p>Gurugram, Haryana</p>
+  <p><a href="mailto:hello@tiffin.example">hello@tiffin.example</a></p>
+  <p><a href="#menu">Menu</a> | <a href="#offers">Offers</a> | <a href="#contact">Contact</a></p>
+  <p>Instagram | X | YouTube</p>
+  <p>© 2026 Tiffin. All rights reserved.</p>
+</div>
+
+</body>
+</html>
